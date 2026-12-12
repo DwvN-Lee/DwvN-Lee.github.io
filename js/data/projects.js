@@ -137,6 +137,31 @@ export const projectsData = [
         ]
     },
     {
+        id: 'halligalli',
+        category: 'frontend',
+        badge: '',
+        heading: '할리갈리 3D 웹 게임',
+        title: 'halligalli-3d',
+        summary: 'Three.js로 만든 브라우저용 할리갈리 게임. 3명의 AI와 대전하며, 같은 과일이 정확히 5개일 때 종을 클릭해 카드를 가져옵니다. 설치 없이 바로 플레이할 수 있습니다.',
+        widgetDesc: '할리갈리 기본 규칙을 그대로 따르는 3D 웹 게임입니다. 나와 AI 3명이 한 테이블에 앉고, 난이도(쉬움·보통·어려움)에 따라 AI의 반응 속도가 달라집니다. 실제 탁상 종 녹음(CC0)으로 종소리를 만들고 Web Audio로 재생하며, 규칙 엔진은 렌더링과 분리해 단위 테스트로 검증했습니다. 데스크톱·모바일·가로 화면을 Playwright E2E로 확인했습니다.',
+        imageUrl: 'halligalli/boot/bell-front.webp',
+        imageAlt: '할리갈리 3D - 테이블 위의 종',
+        tech: ['TypeScript', 'Three.js', 'Vite', 'Web Audio', 'Vitest', 'Playwright'],
+        highlights: [
+            'Three.js 기반 <strong>3D 테이블·카드·종</strong> 렌더링',
+            '렌더링과 분리된 <strong>규칙 엔진</strong> + 난이도별 AI 3명',
+            '실제 종 녹음(CC0)을 쓰는 <strong>Web Audio 효과음</strong>',
+            '<strong>단위 테스트 579개</strong> + 데스크톱·모바일 Playwright E2E'
+        ],
+        demoUrl: '/halligalli/',
+        modalDetails: [
+            {
+                title: 'Overview',
+                content: 'Three.js로 만든 브라우저용 할리갈리 게임입니다. 나와 AI 3명이 대전하며, 펼쳐진 카드 중 같은 과일이 정확히 5개일 때 종을 먼저 클릭하면 카드를 가져옵니다. 설치 없이 이 사이트에서 바로 플레이할 수 있습니다.'
+            }
+        ]
+    },
+    {
         id: 'exam',
         category: 'backend',
         badge: '',

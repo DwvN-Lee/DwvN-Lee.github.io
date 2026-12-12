@@ -165,6 +165,7 @@ function getProjectsForChat() {
         tags: p.tech,
         metrics: extractMetrics(p),
         github: p.githubUrl,
+        demo: p.demoUrl,
         details: p.modalDetails?.[0]?.content || p.summary
     }));
 }
@@ -179,6 +180,7 @@ function extractMetrics(p) {
     else if (p.id === 'k8s-cicd') metrics.push(['3', '자동화 단계'], ['3', 'CI/CD 도구']);
     else if (p.id === 'mon-v1') metrics.push(['2', 'Go 서비스'], ['→v2', 'Istio 전환']);
     else if (p.id === 'dorazy') metrics.push(['4', '팀원'], ['🥉', '해커톤 동상']);
+    else if (p.id === 'halligalli') metrics.push(['579', '단위 테스트'], ['3', 'AI 상대'], ['3', '난이도']);
     return metrics;
 }
 
@@ -413,13 +415,16 @@ async function cwProjectDetail(cwBody, p) {
     ms.appendChild(mrow);
     detail.appendChild(ms);
     detail.appendChild(el('p', '', p.details));
-    var lk = document.createElement('a');
-    lk.href = p.github;
-    lk.target = '_blank';
-    lk.rel = 'noopener noreferrer';
-    lk.textContent = 'GitHub \u2197';
-    lk.className = 'cw-detail-link';
-    detail.appendChild(lk);
+    [[p.demo, 'Play \u2197'], [p.github, 'GitHub \u2197']].forEach(function(link) {
+        if (!link[0]) return;
+        var lk = document.createElement('a');
+        lk.href = link[0];
+        lk.target = '_blank';
+        lk.rel = 'noopener noreferrer';
+        lk.textContent = link[1];
+        lk.className = 'cw-detail-link';
+        detail.appendChild(lk);
+    });
     a.bubble.appendChild(detail);
     cwFadeIn(detail);
 

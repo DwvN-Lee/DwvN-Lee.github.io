@@ -79,7 +79,8 @@ const CATEGORIES = [
     { label: 'All', value: 'all' },
     { label: 'AI Agent', value: 'agent' },
     { label: 'Platform', value: 'platform' },
-    { label: 'Backend', value: 'backend' }
+    { label: 'Backend', value: 'backend' },
+    { label: 'Frontend', value: 'frontend' }
 ];
 
 function renderFilterTabs(onFilter) {
@@ -138,15 +139,26 @@ function renderProjects(cat) {
         });
         card.appendChild(pills);
 
-        // GitHub 링크
+        // 플레이(데모) / GitHub 링크
         var actions = el('div', 'mission-actions');
-        var gh = document.createElement('a');
-        gh.className = 'mission-gh';
-        gh.href = p.githubUrl;
-        gh.target = '_blank';
-        gh.rel = 'noopener noreferrer';
-        gh.textContent = 'GitHub \u2197';
-        actions.appendChild(gh);
+        if (p.demoUrl) {
+            var demo = document.createElement('a');
+            demo.className = 'mission-gh';
+            demo.href = p.demoUrl;
+            demo.target = '_blank';
+            demo.rel = 'noopener noreferrer';
+            demo.textContent = 'Play \u2197';
+            actions.appendChild(demo);
+        }
+        if (p.githubUrl) {
+            var gh = document.createElement('a');
+            gh.className = 'mission-gh';
+            gh.href = p.githubUrl;
+            gh.target = '_blank';
+            gh.rel = 'noopener noreferrer';
+            gh.textContent = 'GitHub \u2197';
+            actions.appendChild(gh);
+        }
         card.appendChild(actions);
 
         // 카드 클릭 → Chat Widget에서 프로젝트 상세 표시
