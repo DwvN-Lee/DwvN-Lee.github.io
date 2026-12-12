@@ -14,7 +14,7 @@ export const projectsData = [
         title: 'obLLMa',
         summary: 'LLM(대규모 언어모델) 서빙 성능을 전용 메트릭으로 모니터링하는 Observability 플랫폼. 첫 토큰 응답 시간(TTFT), 초당 토큰 처리량(TPS), 대기열 깊이(Queue Depth) 등 LLM 특화 Prometheus 메트릭을 설계하고, 단계별 부하 테스트로 성능 병목을 정량 분석했습니다.',
         widgetDesc: 'LLM 서빙 환경에서 기존 웹 서버 메트릭(RPS, Latency)으로는 파악할 수 없는 성능 병목을 발견하기 위해 시작한 프로젝트입니다. 토큰 생성 속도나 요청 대기열 같은 LLM 고유의 지표가 부재했기 때문에, TTFT(첫 토큰 응답 시간), TPS(초당 토큰 처리량), Queue Depth(대기열 깊이) 등 전용 메트릭을 직접 설계했습니다. 5단계 부하 테스트를 통해 실제 병목 지점을 정량적으로 분석했으며, 특히 TTFT가 처리량보다 먼저 성능 저하를 보인다는 점을 발견한 것이 핵심 성과입니다.',
-        imageUrl: 'https://opengraph.githubassets.com/1/DvwN-Lee/obLLMa',
+        imageUrl: 'https://opengraph.githubassets.com/1/DwvN-Lee/obLLMa',
         imageAlt: 'obLLMa - LLM Serving 전용 Observability Stack',
         tech: ['Prometheus', 'Grafana', 'FastAPI', 'Ollama', 'Docker Compose'],
         highlights: [
@@ -23,7 +23,7 @@ export const projectsData = [
             'Baseline → Concurrency Sweep → Sustained Load 등 <strong>단계별 부하 테스트 시나리오</strong>',
             '<strong>TTFT를 canary 지표로 활용</strong>하여 처리량만으로는 드러나지 않는 queuing 병목 탐지'
         ],
-        githubUrl: 'https://github.com/DvwN-Lee/obLLMa',
+        githubUrl: 'https://github.com/DwvN-Lee/obLLMa',
         modalDetails: [
             { title: 'Overview', content: llmObservabilityContent.modal.overview },
             { title: 'Key Features', items: llmObservabilityContent.modal.keyFeatures },
@@ -39,7 +39,7 @@ export const projectsData = [
         title: 'clau-mux',
         summary: 'Claude Code의 tmux 세션 관리와 Gemini/Codex CLI를 AI teammate로 연결하는 MCP 브리지. SendMessage로 inbox.json에 메시지를 기록하면 bridge가 폴링하여 tmux pane에 전달하고, teammate는 write_to_lead MCP 도구로 outbox.json에 응답을 돌려보냅니다.',
         widgetDesc: 'Claude Code에서 Gemini와 Codex를 teammate로 활용하고 싶다는 필요에서 출발했습니다. Lead와 teammate 간 비동기 메시지 흐름을 inbox/outbox JSON + zsh bridge + stdio MCP server의 세 계층으로 분리했고, 어떤 MCP 지원 CLI도 teammate로 연결할 수 있는 범용 구조를 설계했습니다.',
-        imageUrl: 'https://opengraph.githubassets.com/1/DvwN-Lee/clau-mux',
+        imageUrl: 'https://opengraph.githubassets.com/1/DwvN-Lee/clau-mux',
         imageAlt: 'clau-mux - Claude Code AI Teammate Bridge',
         tech: ['Claude Code', 'tmux', 'MCP', 'Node.js', 'zsh', 'Gemini CLI'],
         highlights: [
@@ -48,7 +48,7 @@ export const projectsData = [
             '<strong>세션 격리·중복 방지</strong>: 동일 세션 재진입 차단, orphaned 세션 자동 정리',
             'Gemini CLI · Codex CLI · 임의 MCP 지원 CLI를 <strong>teammate로 범용 연결</strong>'
         ],
-        githubUrl: 'https://github.com/DvwN-Lee/clau-mux',
+        githubUrl: 'https://github.com/DwvN-Lee/clau-mux',
         modalDetails: [
             { title: 'Overview', content: clauMuxContent.modal.overview },
             { title: 'Key Features', items: clauMuxContent.modal.keyFeatures },
@@ -65,7 +65,7 @@ export const projectsData = [
         title: 'fAInancial-agent',
         summary: '한국 금융 데이터(DART 공시, KRX 주가)를 자연어로 질의하는 AI 분석 에이전트. LangGraph 상태 그래프로 에이전트 흐름을 선언적으로 관리하고, MCP 프로토콜로 분리된 도구 서버를 통해 벡터 검색 기반 문서 분석(RAG)을 수행합니다.',
         widgetDesc: '한국 금융 데이터(DART 공시, KRX 주가)를 자연어로 분석하기 위한 AI 에이전트입니다. 단순 API 호출로는 비정형 공시 문서를 다루기 어려워, LangGraph 상태 그래프로 에이전트 흐름을 관리하고 MCP 프로토콜로 도구 서버를 분리하여 유지보수성을 확보했습니다. Voyage AI 임베딩과 FAISS 벡터 검색으로 RAG 파이프라인을 구축했으며, RAGAS 평가를 통해 생성 응답의 문서 충실도를 정량적으로 검증할 수 있도록 설계했습니다.',
-        imageUrl: 'https://opengraph.githubassets.com/1/DvwN-Lee/fAInancial-agent',
+        imageUrl: 'https://opengraph.githubassets.com/1/DwvN-Lee/fAInancial-agent',
         imageAlt: 'fAInancial-agent - LangGraph + MCP 기반 금융 데이터 분석 AI Agent',
         tech: ['LangGraph', 'MCP', 'RAG', 'FAISS', 'FastAPI', 'LangFuse'],
         highlights: [
@@ -74,7 +74,7 @@ export const projectsData = [
             'Voyage AI 임베딩 + FAISS 벡터 검색으로 <strong>DART 공시 문서 RAG(검색 증강 생성)</strong> 구현',
             'RAGAS faithfulness 평가로 <strong>생성 응답의 문서 충실도 정량 검증</strong>'
         ],
-        githubUrl: 'https://github.com/DvwN-Lee/fAInancial-agent',
+        githubUrl: 'https://github.com/DwvN-Lee/fAInancial-agent',
         modalDetails: [
             { title: 'Overview', content: fAInancialAgentContent.modal.overview },
             { title: 'Key Features', items: fAInancialAgentContent.modal.keyFeatures },
@@ -90,7 +90,7 @@ export const projectsData = [
         title: 'gemini-mcp',
         summary: 'Gemini CLI를 Subprocess로 호출하는 MCP Server. OAuth 인증 기반으로 API Key 없이 Gemini를 사용하며, npm 패키지로 배포하여 npx로 즉시 사용 가능합니다.',
         widgetDesc: 'Claude Code에서 Gemini를 활용하기 위해 개발한 MCP Server입니다. Gemini CLI를 subprocess로 호출하고 JSONL 스트림을 파싱하여 실시간 응답을 전달합니다. Multi-Session Workspace 격리, Quota 초과 시 자동 모델 Fallback, change_mode 코드 수정 파서 등을 구현했으며, npm 패키지로 배포하여 설치 없이 npx로 바로 사용할 수 있습니다.',
-        imageUrl: 'https://opengraph.githubassets.com/1/DvwN-Lee/gemini_mcp',
+        imageUrl: 'https://opengraph.githubassets.com/1/DwvN-Lee/gemini_mcp',
         imageAlt: 'gemini-mcp - Gemini CLI MCP Server',
         tech: ['FastMCP', 'TypeScript', 'Node.js', 'Zod', 'Vitest'],
         highlights: [
@@ -99,7 +99,7 @@ export const projectsData = [
             'Session별 <strong>독립 Workspace 격리</strong> + OAuth 인증 symlink 동기화',
             '<strong>npm 패키지 배포</strong>로 npx 기반 zero-install 사용'
         ],
-        githubUrl: 'https://github.com/DvwN-Lee/gemini_mcp',
+        githubUrl: 'https://github.com/DwvN-Lee/gemini_mcp',
         modalDetails: [
             {
                 title: 'Overview',
@@ -144,7 +144,7 @@ export const projectsData = [
         title: 'exam-platform',
         summary: '기존 Django 온라인 시험 시스템을 Django + React Full-Stack으로 완전 재작성한 프로젝트. TDD 3계층 테스트(Unit→Integration→E2E), Service Layer 패턴 분리, DB 쿼리 최적화를 적용했습니다.',
         widgetDesc: '기존 시험 시스템의 View와 비즈니스 로직이 혼재되어 유지보수에 어려움이 있었습니다. Django + React Full-Stack으로 완전 재작성하면서 Service Layer 패턴을 도입하여 관심사를 분리하고, TDD로 Unit → Integration → E2E 3계층 테스트를 처음부터 적용했습니다. N+1 쿼리 최적화도 이 과정에서 수행했으며, 테스트 안전망 덕분에 구조 변경 시에도 안정적으로 리팩토링할 수 있는 환경을 구축했습니다.',
-        imageUrl: 'https://opengraph.githubassets.com/1/DvwN-Lee/exam-platform',
+        imageUrl: 'https://opengraph.githubassets.com/1/DwvN-Lee/exam-platform',
         imageAlt: 'exam-platform - Django + React 온라인 시험 플랫폼',
         tech: ['Django', 'DRF', 'React', 'TypeScript', 'PostgreSQL', 'pytest'],
         highlights: [
@@ -153,7 +153,7 @@ export const projectsData = [
             'N+1 쿼리 + 복합 인덱스 최적화로 <strong>DB 접근 횟수 대폭 감소</strong>',
             'JWT HttpOnly Cookie + 역할 기반 접근 제어(RBAC) <strong>이중 보안 검증</strong>'
         ],
-        githubUrl: 'https://github.com/DvwN-Lee/exam-platform',
+        githubUrl: 'https://github.com/DwvN-Lee/exam-platform',
         modalDetails: [
             {
                 title: 'Overview',
@@ -198,7 +198,7 @@ export const projectsData = [
         title: 'Monitoring-v3',
         summary: 'GCP 환경의 전체 인프라를 Terraform 코드로 관리하고, Terratest로 인프라를 소프트웨어처럼 자동 검증하는 Cloud-Native 플랫폼. ArgoCD 계층적 앱 관리와 Istio 상호 TLS 기반 Zero Trust 네트워크를 구축했습니다.',
         widgetDesc: 'v2(CloudStack) 환경의 한계를 극복하기 위해 GCP로 전환하면서, 인프라를 소프트웨어처럼 자동 검증하는 체계를 구축한 프로젝트입니다. Terraform으로 전체 인프라를 코드로 정의하고, Terratest로 Static → Plan → Network → Compute → Integration까지 다단계 자동 검증을 수행합니다. 단일 명령으로 전체 인프라 프로비저닝이 완료되며, 코드 변경 시 인프라가 자동으로 검증되는 흐름을 완성했습니다.',
-        imageUrl: 'https://opengraph.githubassets.com/1/DvwN-Lee/Monitoring-v3',
+        imageUrl: 'https://opengraph.githubassets.com/1/DwvN-Lee/Monitoring-v3',
         imageAlt: 'Monitoring-v3 - GCP Cloud-Native Monitoring Platform',
         tech: ['GCP', 'Terraform', 'Terratest', 'K3s', 'ArgoCD', 'Istio'],
         highlights: [
@@ -207,7 +207,7 @@ export const projectsData = [
             'ArgoCD <strong>App of Apps 패턴</strong>으로 Infrastructure/Application 계층적 관리',
             'Istio 상호 TLS + GCP 방화벽 + NetworkPolicy <strong>다층 Zero Trust 보안</strong>'
         ],
-        githubUrl: 'https://github.com/DvwN-Lee/Monitoring-v3',
+        githubUrl: 'https://github.com/DwvN-Lee/Monitoring-v3',
         modalDetails: [
             {
                 title: 'Overview',
@@ -255,7 +255,7 @@ export const projectsData = [
         title: 'Monitoring-v2',
         summary: 'CloudStack 환경에서 Terraform IaC + ArgoCD GitOps 자동 배포 기반 마이크로서비스 플랫폼. Istio 상호 TLS Zero Trust 보안과 k6 부하 테스트를 통한 자동 스케일링(HPA) 최적화를 수행했습니다.',
         widgetDesc: 'v1에서 Go로 직접 구현한 Gateway의 한계를 경험한 후, 표준 도구로 전환하여 구축한 플랫폼입니다. Istio Service Mesh로 트래픽 관리와 상호 TLS 보안을 적용하고, ArgoCD로 GitOps 기반 자동 배포를 구현했습니다. k6 부하 테스트 → Grafana 실측 → HPA 임계값 튜닝 사이클을 통해 데이터 기반으로 스케일링 정책을 수립했으며, P99 응답 시간이 크게 개선되는 성과를 달성했습니다.',
-        imageUrl: 'https://opengraph.githubassets.com/1/DvwN-Lee/Monitoring-v2',
+        imageUrl: 'https://opengraph.githubassets.com/1/DwvN-Lee/Monitoring-v2',
         imageAlt: 'Monitoring-v2 - Cloud-Native 마이크로서비스 플랫폼',
         tech: ['Kubernetes', 'Terraform', 'ArgoCD', 'Istio', 'Prometheus', 'k6'],
         highlights: [
@@ -264,7 +264,7 @@ export const projectsData = [
             'k6 부하 테스트 기반 <strong>자동 스케일링 임계값 튜닝으로 P99 응답 시간 대폭 개선</strong>',
             '주요 아키텍처 결정 배경을 <strong>ADR(Architecture Decision Record)로 문서화</strong>'
         ],
-        githubUrl: 'https://github.com/DvwN-Lee/Monitoring-v2',
+        githubUrl: 'https://github.com/DwvN-Lee/Monitoring-v2',
         modalDetails: [
             {
                 title: 'Overview',
@@ -310,14 +310,14 @@ export const projectsData = [
         title: 'Monitoring',
         summary: 'Go 언어의 고루틴(경량 스레드)으로 API Gateway와 통계 수집기를 직접 구현한 마이크로서비스 모니터링 시스템. 커스텀 구현의 한계를 경험하고 v2에서 Istio Service Mesh로 전환했습니다.',
         widgetDesc: 'Service Mesh의 내부 동작 원리를 이해하기 위해 핵심 구성요소를 직접 구현한 프로젝트입니다. Go 고루틴(경량 스레드)으로 Reverse Proxy와 실시간 통계 수집기를 구축했으며, 이 과정에서 장애 격리, 재시도 등의 기능을 커스텀으로 유지하는 비용이 크다는 것을 확인했습니다. 이 경험이 v2에서 Istio를 도입하는 근거가 되었으며, 직접 구현해본 덕분에 표준 도구의 동작 방식을 깊이 이해하는 계기가 되었습니다.',
-        imageUrl: 'https://opengraph.githubassets.com/1/DvwN-Lee/Monitoring',
+        imageUrl: 'https://opengraph.githubassets.com/1/DwvN-Lee/Monitoring',
         imageAlt: 'Monitoring - 실시간 마이크로서비스 모니터링 v1',
         tech: ['Go', 'FastAPI', 'Kubernetes', 'Kustomize', 'Redis'],
         highlights: [
             'Go 고루틴 기반 <strong>커스텀 Reverse Proxy + 실시간 통계 수집기</strong> 직접 구현',
             '커스텀 구현의 한계를 데이터 기반으로 분석 → <strong>v2에서 Istio Service Mesh로 전환 결정</strong>'
         ],
-        githubUrl: 'https://github.com/DvwN-Lee/Monitoring',
+        githubUrl: 'https://github.com/DwvN-Lee/Monitoring',
         modalDetails: [
             {
                 title: 'Overview',
@@ -358,7 +358,7 @@ export const projectsData = [
         title: 'k8s-cicd-automation',
         summary: 'CloudStack 환경에서 Terraform + Ansible로 Kubernetes 클러스터를 자동 구축하는 인프라 자동화 프로젝트. Jenkins/GitLab/Docker Registry 기반 Git Push → 자동 배포 파이프라인을 구현했습니다.',
         widgetDesc: 'Kubernetes 클러스터의 반복적인 수동 구축 과정을 자동화하기 위한 프로젝트입니다. Terraform으로 VM을 프로비저닝하면 Ansible Inventory가 자동 생성되고, Playbook이 Kubernetes + Cilium 네트워크 + MetalLB 로드밸런서까지 한 번에 구성합니다. Jenkins + GitLab을 연동하여 코드 Push만으로 빌드부터 배포까지 자동으로 진행되는 파이프라인을 함께 구축했습니다.',
-        imageUrl: 'https://opengraph.githubassets.com/1/DvwN-Lee/k8s-cicd-automation',
+        imageUrl: 'https://opengraph.githubassets.com/1/DwvN-Lee/k8s-cicd-automation',
         imageAlt: 'k8s-cicd-automation - Kubernetes CI/CD Infrastructure',
         tech: ['Terraform', 'Ansible', 'Kubernetes', 'Cilium', 'MetalLB', 'Jenkins'],
         highlights: [
@@ -366,7 +366,7 @@ export const projectsData = [
             'Ansible Playbook으로 <strong>Kubernetes + Cilium 네트워크 + MetalLB 로드밸런서</strong> 자동 구성',
             'Jenkins + GitLab + Docker Registry <strong>코드 Push → 빌드 → 배포 자동화 파이프라인</strong>'
         ],
-        githubUrl: 'https://github.com/DvwN-Lee/k8s-cicd-automation',
+        githubUrl: 'https://github.com/DwvN-Lee/k8s-cicd-automation',
         modalDetails: [
             {
                 title: 'Overview',

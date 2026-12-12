@@ -7,7 +7,7 @@ LangGraph StateGraph와 MCP Protocol로 AI Agent를 설계하고, Prometheus 기
 Backend(Django, FastAPI, Go) 개발 경험을 토대로 Cloud-Native Platform(Kubernetes, Terraform, Istio, ArgoCD)을 직접 설계하고 구현했으며, 이 인프라 역량을 기반으로 AI Agent 시스템의 배포, 관측, 품질 검증까지 엔드투엔드로 수행합니다.
 
 **Email:** dongju101101@gmail.com
-**GitHub:** https://github.com/DvwN-Lee
+**GitHub:** https://github.com/DwvN-Lee
 **Portfolio Site:** https://dwvn-lee.github.io
 
 ---
@@ -74,7 +74,7 @@ Backend(Django, FastAPI, Go) 개발 경험을 토대로 Cloud-Native Platform(Ku
 
 **기간:** 2025.12 ~ 2026.03
 **역할:** 1인 프로젝트 (AI Agent 설계, Backend 개발)
-**GitHub:** https://github.com/DvwN-Lee/fAInancial-agent
+**GitHub:** https://github.com/DwvN-Lee/fAInancial-agent
 
 #### 프로젝트 개요
 
@@ -130,7 +130,7 @@ Backend(Django, FastAPI, Go) 개발 경험을 토대로 Cloud-Native Platform(Ku
 
 **기간:** 2025.12 ~ 2026.03
 **역할:** 1인 프로젝트 (메트릭 설계, 부하 분석)
-**GitHub:** https://github.com/DvwN-Lee/obLLMa
+**GitHub:** https://github.com/DwvN-Lee/obLLMa
 
 #### 프로젝트 개요
 
@@ -185,7 +185,7 @@ LLM Serving 환경에 특화된 Observability Stack입니다. 기존 웹 서버 
 
 **기간:** 2026.02
 **역할:** 1인 프로젝트 (MCP Server 설계 및 구현)
-**GitHub:** https://github.com/DvwN-Lee/gemini_mcp
+**GitHub:** https://github.com/DwvN-Lee/gemini_mcp
 **npm:** @dongju101/gemini-mcp
 
 #### 프로젝트 개요
@@ -240,7 +240,7 @@ Gemini CLI를 Subprocess로 호출하는 MCP Server입니다. Google AI Pro 구�
 
 **기간:** 2025.12 ~ 2026.02
 **역할:** 1인 프로젝트 (Infrastructure 설계 및 구축, Backend 개발)
-**GitHub:** [https://github.com/DvwN-Lee/Monitoring-v3](https://github.com/DvwN-Lee/Monitoring-v3)
+**GitHub:** [https://github.com/DwvN-Lee/Monitoring-v3](https://github.com/DwvN-Lee/Monitoring-v3)
 
 #### 프로젝트 개요
 
@@ -321,7 +321,7 @@ v2(Solid Cloud) 환경의 한계(수동 인프라 프로비저닝, 검증 부재
 
 **기간:** 2025.12 ~ 2026.02
 **역할:** 1인 프로젝트 (Full-Stack 개발, Test Automation)
-**GitHub:** https://github.com/DvwN-Lee/exam-platform
+**GitHub:** https://github.com/DwvN-Lee/exam-platform
 
 #### 프로젝트 개요
 
@@ -400,7 +400,7 @@ Legacy 온라인 시험 시스템(Django 2.1/Python 3.7/jQuery)을 Django 5.2 LT
 
 **기간:** 2025.09.30 ~ 2025.12.19
 **역할:** 1인 프로젝트 (Infrastructure 설계 및 구축, Backend 개발)
-**GitHub:** https://github.com/DvwN-Lee/Monitoring-v2
+**GitHub:** https://github.com/DwvN-Lee/Monitoring-v2
 
 #### 프로젝트 개요
 
@@ -471,7 +471,7 @@ Solid Cloud(CloudStack) 환경에서 Terraform 기반 Infrastructure 자동화�
 
 **기간:** 2025.11.27 ~ 2025.11.30
 **역할:** 1인 프로젝트 (Infrastructure 설계 및 구축)
-**GitHub:** https://github.com/DvwN-Lee/k8s-cicd-automation
+**GitHub:** https://github.com/DwvN-Lee/k8s-cicd-automation
 
 #### 프로젝트 개요
 
@@ -527,7 +527,7 @@ CloudStack 환경에서 Terraform과 Ansible을 조합하여 Kubernetes Cluster�
 
 **기간:** 2025.09.02 ~ 2025.09.27
 **역할:** 1인 프로젝트 (Architecture 설계, Backend 개발)
-**GitHub:** https://github.com/DvwN-Lee/Monitoring
+**GitHub:** https://github.com/DwvN-Lee/Monitoring
 
 #### 프로젝트 개요
 
@@ -681,7 +681,7 @@ CloudStack 환경에서 Terraform과 Ansible을 조합하여 Kubernetes Cluster�
 ## 연락처
 
 **Email:** dongju101101@gmail.com
-**GitHub:** https://github.com/DvwN-Lee
+**GitHub:** https://github.com/DwvN-Lee
 **Blog:** https://velog.io/@dvwn-lee
 **Portfolio Site:** https://dwvn-lee.github.io
 

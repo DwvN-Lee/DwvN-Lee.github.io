@@ -20,14 +20,14 @@ export const config = {
     socials: [
         {
             name: 'GitHub',
-            url: 'https://github.com/DvwN-Lee',
+            url: 'https://github.com/DwvN-Lee',
             iconClass: 'fab fa-github',
-            handle: 'github.com/DvwN-Lee'
+            handle: 'github.com/DwvN-Lee'
         }
     ],
     contact: {
         email: 'dongju101101@gmail.com',
-        github: 'github.com/DvwN-Lee',
+        github: 'github.com/DwvN-Lee',
         location: 'Anyang, Gyeonggi-do, Korea'
     },
     constants: {

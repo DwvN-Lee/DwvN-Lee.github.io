@@ -257,7 +257,7 @@ body{font-family:var(--font);color:var(--text);background:var(--bg);
     </div>
     <div class="hero-btns">
       <a href="#projects" class="btn btn-primary">Projects</a>
-      <a href="https://github.com/DvwN-Lee" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub &#8599;</a>
+      <a href="https://github.com/DwvN-Lee" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub &#8599;</a>
     </div>
   </div>
 </section>
@@ -298,7 +298,7 @@ body{font-family:var(--font);color:var(--text);background:var(--bg);
 
 <!-- Footer -->
 <div class="footer">
-  <p><a href="mailto:dongju101101@gmail.com">dongju101101@gmail.com</a> &middot; <a href="https://github.com/DvwN-Lee" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+  <p><a href="mailto:dongju101101@gmail.com">dongju101101@gmail.com</a> &middot; <a href="https://github.com/DwvN-Lee" target="_blank" rel="noopener noreferrer">GitHub</a></p>
   <p style="margin-top:6px;font-size:.75rem">&copy; 2026 Dongju Lee</p>
 </div>
 
@@ -320,49 +320,49 @@ var DATA = {
   intro: {
     text: 'LangGraph, MCP Protocol, RAG 기반 AI Agent를 설계하고 구현하는 AI Agent Developer 이동주입니다. FastAPI + Docker Compose로 Agent 서비스를 배포하고, Prometheus 기반 LLM 전용 메트릭을 설계하여 Observability를 확보한 경험이 있습니다.',
     toolName: 'get_profile()',
-    toolResults: ['Email: dongju101101@gmail.com', 'GitHub: github.com/DvwN-Lee', 'Location: Anyang, Korea']
+    toolResults: ['Email: dongju101101@gmail.com', 'GitHub: github.com/DwvN-Lee', 'Location: Anyang, Korea']
   },
   projects: [
     { id:'financial', name:'fAInancial-agent', sub:'Agent System', cat:'agent', featured:true,
       tags:['LangGraph','MCP','RAG','FAISS','FastAPI','LangFuse'],
       desc:'LangGraph StateGraph + MCP Protocol 기반 한국 금융 데이터 분석 AI Agent. DART/KRX 데이터를 자연어로 질의하고, Voyage AI 임베딩 + FAISS 벡터 검색으로 공시 문서 RAG를 수행합니다.',
       metrics:[['99','tests'],['94','commits'],['RAGAS faith','1.000'],['3','Docker services']],
-      github:'https://github.com/DvwN-Lee/fAInancial-agent',
+      github:'https://github.com/DwvN-Lee/fAInancial-agent',
       details:'Phase 0(while loop) \u2192 Phase 2-B(LangGraph StateGraph) 진화 과정을 코드로 보존. MCP Server(FastMCP Streamable HTTP)로 DART/KRX/RAG 도구를 분리. LangFuse v3 self-hosted tracing 통합. Streamlit Bloomberg Terminal 테마 UI.'
     },
     { id:'llm-obs', name:'llm-serving-observability', sub:'LLM Infra', cat:'infra', featured:true,
       tags:['Prometheus','Grafana','FastAPI','Ollama','Docker'],
       desc:'LLM Serving 전용 Observability Stack. TTFT, TPS, TPOT, Queue Depth 등 11개 커스텀 Prometheus 메트릭을 설계하고, 5개 부하 테스트 시나리오로 성능을 정량 분석했습니다.',
       metrics:[['11','LLM metrics'],['5','load scenarios'],['TTFT','213x degradation'],['10','Grafana panels']],
-      github:'https://github.com/DvwN-Lee/llm-serving-observability',
+      github:'https://github.com/DwvN-Lee/llm-serving-observability',
       details:'MonitoredSemaphore로 active_requests/queue_depth를 추적. TTFT 213x 열화 발견 \u2014 throughput만으로는 보이지 않는 queuing bottleneck을 canary metric으로 가시화.'
     },
     { id:'ai-exam', name:'AI-exam-platform', sub:'Agent System', cat:'agent', featured:true,
       tags:['MCP x5','Multi-Agent','Django 5.2','React 19','GKE','Terraform'],
       desc:'Django 5.2 + React 19 Full-Stack 시험 플랫폼. 5개 MCP 서버 통합, Multi-Agent consensus/VETO 프로토콜 적용.',
       metrics:[['957','tests'],['309','commits'],['95%','coverage'],['86','PRs']],
-      github:'https://github.com/DvwN-Lee/AI-exam-platform',
+      github:'https://github.com/DwvN-Lee/AI-exam-platform',
       details:'5 MCP Servers 통합. Multi-Agent consensus protocol. AI Exam Agent BRD: Generator \u2192 Critic \u2192 Refiner 파이프라인 설계.'
     },
     { id:'token', name:'Token Monitor', sub:'Agent Tooling', cat:'tooling', featured:true,
       tags:['TypeScript','SQLite','commander.js','Vitest'],
       desc:'AI Agent 토큰 소비를 추적하고 코드 품질 메트릭을 정량화하는 CLI 도구. 모델 교체 시뮬레이션으로 비용 최적화를 지원합니다.',
       metrics:[['3-layer','architecture'],['4','CLI commands'],['v1.1.0','release']],
-      github:'https://github.com/DvwN-Lee/Token_monitoring',
+      github:'https://github.com/DwvN-Lee/Token_monitoring',
       details:'Collector \u2192 Core Engine \u2192 Reporter 3계층 플러그 구조. Session-Commit matching. simulate 명령으로 모델 교체 비용 예측.'
     },
     { id:'saga', name:'SAGA Methodology', sub:'Agent Tooling', cat:'tooling', featured:false,
       tags:['Methodology','VETO','TDAID','Multi-Agent'],
       desc:'AI Agent 협업 개발 방법론. 6-Phase 워크플로우, VETO bilateral rejection 프로토콜.',
       metrics:[['9','core docs'],['19','research docs'],['6','phases']],
-      github:'https://github.com/DvwN-Lee/SAGA-Methodology',
+      github:'https://github.com/DwvN-Lee/SAGA-Methodology',
       details:'6단계 워크플로우. 3-Track 라우팅. VETO mechanism. TDAID TDD 확장.'
     },
     { id:'clmux', name:'clmux', sub:'Agent Tooling', cat:'tooling', featured:false,
       tags:['zsh','tmux','Claude Code'],
       desc:'Claude Code multi-session 격리를 위한 tmux wrapper.',
       metrics:[['234','lines'],['iTerm2','optimized']],
-      github:'https://github.com/DvwN-Lee/clmux',
+      github:'https://github.com/DwvN-Lee/clmux',
       details:'ITERM_SESSION_ID 기반 세션 네이밍. 위험한 tmux 바인딩 비활성화. HUP trap으로 detached session 방지.'
     }
   ],
@@ -380,7 +380,7 @@ var DATA = {
     {period:'2025.09 ~ 2025.12', title:'Monitoring v2/v3 Platform', desc:'Terraform IaC, ArgoCD GitOps, Istio Service Mesh, Observability Stack 구축'},
     {period:'2025.05 ~ present', title:'D-Lab Coding Academy', desc:'Python 프로그래밍 강사'}
   ],
-  contact: {email:'dongju101101@gmail.com',github:'github.com/DvwN-Lee',location:'Anyang, Gyeonggi-do, Korea'}
+  contact: {email:'dongju101101@gmail.com',github:'github.com/DwvN-Lee',location:'Anyang, Gyeonggi-do, Korea'}
 };
 
 /* ========== MAIN PAGE RENDER ========== */

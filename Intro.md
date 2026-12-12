@@ -66,7 +66,7 @@ LangGraph StateGraph로 금융 데이터 분석 Agent를 구현하면서, Promet
 **기간:** 2025.09 ~ 2025.12
 **역할:** 1인 프로젝트 (인프라 설계, 구축, 백엔드 개발)
 **기술 스택:** Kubernetes, Terraform, Argo CD, Istio, Prometheus, Grafana, Loki, Kustomize, Go, Python (FastAPI)
-**GitHub:** https://github.com/DvwN-Lee/Monitoring-v2
+**GitHub:** https://github.com/DwvN-Lee/Monitoring-v2
 
 #### 프로젝트 개요
 
@@ -142,7 +142,7 @@ Solid Cloud(CloudStack) 환경에서 Terraform을 활용한 인프라 자동화 
 **기간:** 2024
 **역할:** 1인 프로젝트 (인프라 설계 및 구축)
 **기술 스택:** Terraform, Ansible, Kubernetes v1.28.15, Cilium CNI, MetalLB, Jenkins, GitLab, Docker Registry
-**GitHub:** https://github.com/DvwN-Lee/k8s-cicd-automation
+**GitHub:** https://github.com/DwvN-Lee/k8s-cicd-automation
 
 #### 프로젝트 개요
 
@@ -181,7 +181,7 @@ CloudStack 환경에서 Terraform과 Ansible을 활용하여 Kubernetes 클러�
 **기간:** 2025.08
 **역할:** 1인 프로젝트 (아키텍처 설계, 백엔드 개발)
 **기술 스택:** Go, Python (FastAPI), Kubernetes, Kustomize, Redis, SQLite, WebSocket
-**GitHub:** https://github.com/DvwN-Lee/Monitoring
+**GitHub:** https://github.com/DwvN-Lee/Monitoring
 
 #### 프로젝트 개요
 
@@ -277,7 +277,7 @@ v1.0 프로젝트는 Cloud-Native v2.0으로 발전했습니다. 커스텀 로�
 **기간:** 2023.06
 **역할:** Fullstack 개발 (1인 프로젝트)
 **기술 스택:** Django, MySQL, Django ORM, jQuery, Bootstrap, Django Admin
-**GitHub:** https://github.com/DvwN-Lee/onlineexam
+**GitHub:** https://github.com/DwvN-Lee/onlineexam
 
 #### 프로젝트 개요
 
@@ -331,7 +331,7 @@ Django 프레임워크를 활용한 풀스택 웹 애플리케이션으로, 온�
 **기간:** 2023.05
 **역할:** Backend 개발
 **기술 스택:** Spring Boot, WebSocket, JPA, Thymeleaf, MySQL
-**GitHub:** https://github.com/DvwN-Lee/demochat
+**GitHub:** https://github.com/DwvN-Lee/demochat
 
 #### 프로젝트 개요
 
@@ -482,6 +482,6 @@ Backend 개발과 DevOps 운영 경험을 결합하여, 애플리케이션 레�
 ## 8. 연락처
 
 **Email:** dongju101101@gmail.com
-**GitHub:** https://github.com/DvwN-Lee
+**GitHub:** https://github.com/DwvN-Lee
 **Blog:** https://velog.io/@dvwn-lee
 **Portfolio:** https://dwvn-lee.github.io

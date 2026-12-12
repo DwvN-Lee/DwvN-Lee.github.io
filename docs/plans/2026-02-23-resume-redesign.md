@@ -313,7 +313,7 @@ Cloud            GCP · AWS(학습) · CloudStack
     <ul class="contact-list">
       <li>010-8328-7743</li>
       <li><a href="mailto:dongju101101@gmail.com">dongju101101@gmail.com</a></li>
-      <li><a href="https://github.com/DvwN-Lee">github.com/DvwN-Lee</a></li>
+      <li><a href="https://github.com/DwvN-Lee">github.com/DwvN-Lee</a></li>
       <li><a href="https://velog.io/@dvwn-lee">velog.io/@dvwn-lee</a></li>
       <li>경기도 안양시</li>
     </ul>
@@ -683,7 +683,7 @@ Cloud            GCP · AWS(학습) · CloudStack
       <div class="project-meta">
         <span>1인 프로젝트</span>
         <span class="meta-sep">·</span>
-        <a href="https://github.com/DvwN-Lee/exam-platform">github.com/DvwN-Lee/exam-platform</a>
+        <a href="https://github.com/DwvN-Lee/exam-platform">github.com/DwvN-Lee/exam-platform</a>
       </div>
       <ul class="project-bullets">
         <li>Legacy Django 2.1/jQuery를 <strong>Django 5.2 LTS / React 19 Full-Stack으로 완전 재작성</strong></li>
@@ -710,7 +710,7 @@ Cloud            GCP · AWS(학습) · CloudStack
         <span>1인 프로젝트</span>
         <span class="evolution-tag">v2 GCP 전환 고도화</span>
         <span class="meta-sep">·</span>
-        <a href="https://github.com/DvwN-Lee/Monitoring-v3">github.com/DvwN-Lee/Monitoring-v3</a>
+        <a href="https://github.com/DwvN-Lee/Monitoring-v3">github.com/DwvN-Lee/Monitoring-v3</a>
       </div>
       <ul class="project-bullets">
         <li>Terraform Module 기반 GCP 인프라 전체(VPC, Firewall, VM, Secret Manager) 코드화,
@@ -757,7 +757,7 @@ Cloud            GCP · AWS(학습) · CloudStack
         <span>1인 프로젝트</span>
         <span class="evolution-tag">v1 고도화</span>
         <span class="meta-sep">·</span>
-        <a href="https://github.com/DvwN-Lee/Monitoring-v2">github.com/DvwN-Lee/Monitoring-v2</a>
+        <a href="https://github.com/DwvN-Lee/Monitoring-v2">github.com/DwvN-Lee/Monitoring-v2</a>
       </div>
       <ul class="project-bullets">
         <li>GitHub Actions CI + ArgoCD CD Pipeline 구축
@@ -785,7 +785,7 @@ Cloud            GCP · AWS(학습) · CloudStack
       <div class="project-meta">
         <span>1인 프로젝트</span>
         <span class="meta-sep">·</span>
-        <a href="https://github.com/DvwN-Lee/k8s-cicd-automation">github.com/DvwN-Lee/k8s-cicd-automation</a>
+        <a href="https://github.com/DwvN-Lee/k8s-cicd-automation">github.com/DwvN-Lee/k8s-cicd-automation</a>
       </div>
       <ul class="project-bullets">
         <li>Terraform으로 CloudStack Infrastructure 코드화,

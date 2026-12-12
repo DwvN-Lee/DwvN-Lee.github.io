@@ -200,7 +200,7 @@ function getExperienceForChat() {
 function getContactData() {
     return config.contact || {
         email: config.email,
-        github: config.socials[0]?.handle || 'github.com/DvwN-Lee',
+        github: config.socials[0]?.handle || 'github.com/DwvN-Lee',
         location: 'Korea'
     };
 }
