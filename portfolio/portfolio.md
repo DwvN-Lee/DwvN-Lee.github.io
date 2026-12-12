@@ -8,7 +8,7 @@ Backend(Django, FastAPI, Go) 개발 경험을 토대로 Cloud-Native Platform(Ku
 
 **Email:** dongju101101@gmail.com
 **GitHub:** https://github.com/DvwN-Lee
-**Portfolio Site:** https://dvwn-lee.github.io
+**Portfolio Site:** https://dwvn-lee.github.io
 
 ---
 
@@ -683,7 +683,7 @@ CloudStack 환경에서 Terraform과 Ansible을 조합하여 Kubernetes Cluster�
 **Email:** dongju101101@gmail.com
 **GitHub:** https://github.com/DvwN-Lee
 **Blog:** https://velog.io/@dvwn-lee
-**Portfolio Site:** https://dvwn-lee.github.io
+**Portfolio Site:** https://dwvn-lee.github.io
 
 ---
 

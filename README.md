@@ -85,7 +85,7 @@ AI Agent Developer 이동주의 개인 포트폴리오 웹사이트입니다.
 ## 프로젝트 구조
 
 ```
-DvwN-Lee.github.io/
+DwvN-Lee.github.io/
 ├── index.html                      # 메인 HTML 파일
 ├── style.css                       # 통합 스타일시트
 ├── README.md                       # 프로젝트 문서
@@ -170,7 +170,7 @@ npm run serve
 
 GitHub Pages를 통해 자동 배포됩니다. `main` branch에 push하면 자동으로 사이트가 업데이트됩니다.
 
-**사이트 URL**: https://dvwn-lee.github.io
+**사이트 URL**: https://dwvn-lee.github.io
 
 ---
 
