@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#142631" />
+    <meta name="description" content="할리갈리 3D: 나와 AI 3명이 겨루는 종 치기 카드 게임" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23142631'/%3E%3Cpath d='M6 21a10 10 0 0 1 20 0z' fill='%23d8b563'/%3E%3Crect x='4' y='21' width='24' height='3' rx='1.5' fill='%23b8934a'/%3E%3Ccircle cx='16' cy='9' r='2' fill='%23d8b563'/%3E%3C/svg%3E"
+    />
+    <title>Halli Galli 3D</title>
+
+    <!-- Without JavaScript the loader is hidden and only the <noscript> notice below is shown. -->
+    <noscript><style>#boot{display:none!important}</style></noscript>
+
+    <!-- Boot loader (D-66): everything it needs is in this file so it paints before any script runs. The files live in
+         public/ and are addressed through Vite's base-URL placeholder so a sub-path deploy works. The 700 weight is the status text; the 400 weight is for the game's own text (D-67, src/styles.css), preloaded so the title does not wait for it. -->
+    <link rel="preload" as="font" type="font/woff2" href="/halligalli/fonts/dongle-700.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/halligalli/fonts/dongle-400.woff2" crossorigin />
+    <link rel="preload" as="image" type="image/webp" href="/halligalli/boot/card-back.webp" />
+    <link rel="preload" as="image" type="image/webp" href="/halligalli/boot/bell-front.webp" />
+
+    <style id="boot-css">@font-face{font-family:Dongle;font-style:normal;font-weight:400;font-display:swap;src:url(/halligalli/fonts/dongle-400.woff2)format("woff2")}@font-face{font-family:Dongle;font-style:normal;font-weight:700;font-display:swap;src:url(/halligalli/fonts/dongle-700.woff2)format("woff2")}@font-face{font-family:Dongle Fallback;font-weight:400;src:local(Apple SD Gothic Neo),local(AppleSDGothicNeo-Regular),local(Noto Sans KR),local(NotoSansKR-Regular),local(Malgun Gothic),local(MalgunGothic);size-adjust:52%}@font-face{font-family:Dongle Fallback;font-weight:700;src:local(AppleSDGothicNeo-Bold),local(Apple SD Gothic Neo Bold),local(NotoSansKR-Bold),local(Noto Sans KR Bold),local(Malgun Gothic Bold),local(MalgunGothic-Bold);size-adjust:52%}html,body{background:#0e1d26;height:100%;margin:0}[hidden]{display:none!important}.boot-sr-only{clip-path:inset(50%);white-space:nowrap;border:0;width:1px;height:1px;margin:-1px;padding:0;position:absolute;overflow:hidden}.boot{--boot-stage:#0e1d26;--boot-felt:#2a5357;--boot-text:#f7f3ea;--boot-muted:#f7f3eac2;--boot-accent:#78b8ff;--boot-accent-edge:#4f8fd6;--boot-brass:#d8b563;--boot-danger:#ff8797;--boot-font:"Dongle", "Dongle Fallback", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;--cw:clamp(64px, min(18vw, 13vh), 104px);z-index:10;padding:max(16px, env(safe-area-inset-top,0px)) max(16px, env(safe-area-inset-right,0px)) max(16px, env(safe-area-inset-bottom,0px)) max(16px, env(safe-area-inset-left,0px));background:radial-gradient(ellipse 125% 105% at 50% 46%, transparent 52%, #0000004d 100%), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"), radial-gradient(ellipse 90% 80% at 50% 44%, var(--boot-felt) 0%, var(--boot-stage) 100%);background-color:var(--boot-stage);color:var(--boot-text);font-family:var(--boot-font);text-align:center;word-break:keep-all;text-transform:none;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjust:100%;font-size:26px;font-weight:400;line-height:1.25;transition:opacity .2s linear;display:flex;position:fixed;inset:0;overflow:hidden auto}.boot *,.boot :before,.boot :after{box-sizing:border-box}.boot.boot--exit{opacity:0;pointer-events:none}.boot__stack{flex-direction:column;align-items:center;gap:clamp(8px,2.2vh,20px);width:100%;margin:auto;display:flex;position:relative}.boot-scene{--ch:calc(var(--cw) * 1.4);--dx:calc(var(--cw) * 1.45);--dy:var(--ch);--spread:calc(var(--dx) * 2 + var(--cw));--bw:calc(var(--spread) * .46);--bh:calc(var(--bw) * 322 / 512);z-index:0;width:calc(var(--cw) * 4.3);height:calc(var(--ch) * 3);flex:none;transition:opacity .2s linear;position:relative}.boot-card{left:calc(50% - var(--cw) / 2);top:calc(50% - var(--ch) / 2);width:var(--cw);height:var(--ch);perspective:calc(var(--cw) * 5);will-change:transform;position:absolute}.boot-card--n{--x:0px;--y:calc(var(--dy) * -1);--r:-6deg;z-index:7;animation:3.4s linear infinite boot-mv-n}.boot-card--e{--x:var(--dx);--y:0px;--r:5deg;z-index:6;animation:3.4s linear infinite boot-mv-e}.boot-card--s{--x:0px;--y:var(--dy);--r:-4deg;z-index:5;animation:3.4s linear infinite boot-mv-s}.boot-card--w{--x:calc(var(--dx) * -1);--y:0px;--r:7deg;z-index:4;animation:3.4s linear infinite boot-mv-w}.boot-card__shadow,.boot-deck__card{border-radius:6.4%/4.571%;position:absolute;inset:0}.boot-card__shadow{box-shadow:0 calc(var(--cw) * .05) calc(var(--cw) * .12) #0006, 0 1px 2px #0006}.boot-card__flip{transform-style:preserve-3d;will-change:transform;position:absolute;inset:0}.boot-card--n .boot-card__flip{animation:3.4s linear infinite boot-fl-n}.boot-card--e .boot-card__flip{animation:3.4s linear infinite boot-fl-e}.boot-card--s .boot-card__flip{animation:3.4s linear infinite boot-fl-s}.boot-card--w .boot-card__flip{animation:3.4s linear infinite boot-fl-w}.boot-card__face{backface-visibility:hidden;background:#fff9ec;border-radius:6.4%/4.571%;position:absolute;inset:0;overflow:hidden}.boot-card__face--front{transform:rotateY(180deg)}.boot-card__face img{-webkit-user-select:none;user-select:none;-webkit-user-drag:none;width:100%;height:100%;display:block}.boot-deck{left:calc(50% - var(--cw) / 2);top:calc(50% - var(--ch) / 2);z-index:1;width:var(--cw);height:var(--ch);will-change:transform, opacity;animation:3.4s linear infinite boot-deck-fade;position:absolute}.boot-deck__card{box-shadow:0 calc(var(--cw) * .04) calc(var(--cw) * .1) #00000061;background:#fff9ec;overflow:hidden}.boot-deck__card img{width:100%;height:100%;display:block}.boot-deck__card--1{transform:translate(calc(var(--cw) * -.05), calc(var(--cw) * .05)) rotate(-3.5deg)}.boot-deck__card--2{transform:translate(calc(var(--cw) * .03), calc(var(--cw) * .025)) rotate(2.2deg)}.boot-bell,.boot-bell-shadow,.boot-ring{position:absolute;top:50%;left:50%}.boot-bell{z-index:9;width:var(--bw);height:var(--bh);margin:calc(var(--bh) * -.5) 0 0 calc(var(--bw) * -.5);transform-origin:50% 100%;opacity:0;will-change:transform, opacity;animation:3.4s linear infinite boot-bell-drop,3.4s linear infinite boot-bell-fade}.boot-bell img{-webkit-user-select:none;user-select:none;-webkit-user-drag:none;width:100%;height:100%;display:block}.boot-bell-shadow{z-index:8;width:calc(var(--bw) * 1.02);height:calc(var(--bw) * .2);margin:calc(var(--bh) * .5 - var(--bw) * .1) 0 0 calc(var(--bw) * -.51);opacity:0;will-change:transform, opacity;background:radial-gradient(#00000080,#0000 68%);border-radius:50%;animation:3.4s linear infinite boot-bell-shadow}.boot-ring{z-index:3;width:calc(var(--bw) * .9);height:calc(var(--bw) * .32);margin:calc(var(--bh) * .5 - var(--bw) * .2) 0 0 calc(var(--bw) * -.45);border:2.5px solid var(--boot-brass);opacity:0;will-change:transform, opacity;pointer-events:none;border-radius:50%;box-shadow:0 0 14px #d8b56373}.boot-ring--1{animation:3.4s linear infinite boot-ring-1}.boot-ring--2{animation:3.4s linear infinite boot-ring-2}.boot-ding{z-index:10;width:0;height:0;margin-top:calc(var(--bh) * -.12);pointer-events:none;position:absolute;top:50%;left:50%}.boot-tick{left:calc(var(--cw) * -.032);top:calc(var(--cw) * -.09);width:calc(var(--cw) * .064);height:calc(var(--cw) * .18);background:var(--boot-brass);opacity:0;will-change:transform, opacity;border-radius:999px;animation:3.4s linear infinite boot-tick;position:absolute}.boot-copy{flex-direction:column;align-items:center;gap:clamp(8px,1.8vh,16px);width:100%;max-width:420px;margin-bottom:calc(-1*clamp(0px,100vh - 700px,70px));display:flex}.boot-status{margin:0}.boot-status__text{color:var(--boot-text);text-shadow:0 2px 10px #00000059;margin:0;font-size:35px;font-weight:700;line-height:1.2}.boot-status__static{display:none}.boot-dots{vertical-align:.02em;gap:.13em;margin-left:.2em;display:inline-flex}.boot-dots i{opacity:.25;background:currentColor;border-radius:50%;width:.17em;height:.17em;display:block}.boot-dots i:first-child{animation:1.2s step-end infinite boot-dot-1}.boot-dots i:nth-child(2){animation:1.2s step-end infinite boot-dot-2}.boot-dots i:nth-child(3){animation:1.2s step-end infinite boot-dot-3}.boot-panel{background:#08151c8c;border:1.5px solid #f7f3ea29;border-radius:28px;width:min(100%,380px);padding:14px 22px 18px;box-shadow:0 12px 28px #00000047,inset 0 1px #f7f3ea14}.boot-slow{opacity:0;will-change:opacity;flex-direction:column;align-items:center;gap:10px;animation:.3s linear 10s forwards boot-slow-fade;display:flex}.boot-slow .boot-btn{visibility:hidden;animation:1ms linear 10s forwards boot-slow-show}.boot-slow__msg{color:var(--boot-text);text-wrap:pretty;margin:0;font-size:26px;font-weight:400;line-height:1.25}.boot-btn{font:inherit;letter-spacing:0;text-transform:none;cursor:pointer;appearance:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;border:0;border-radius:999px;justify-content:center;align-items:center;gap:8px;margin:0;padding:0 26px;font-size:28px;font-weight:700;line-height:1.15;transition:transform 90ms ease-out,box-shadow 90ms ease-out,background-color .12s linear;display:inline-flex}.boot-btn__label{padding-top:.12em;display:block}.boot-btn svg{flex:none;width:24px;height:24px;display:block}.boot-btn--primary{background:var(--boot-accent);color:#0e1d26;min-width:152px;min-height:54px;box-shadow:0 4px 0 var(--boot-accent-edge), 0 10px 16px #0000004d, inset 0 2px 0 #ffffff59;margin-bottom:4px}.boot-btn--primary:hover{background:#8fc6ff}.boot-btn--primary:active{box-shadow:0 1px 0 var(--boot-accent-edge), 0 3px 6px #0000004d, inset 0 2px 0 #ffffff4d;background:#8fc6ff;transform:translateY(3px)}.boot-btn--secondary{min-width:132px;min-height:48px;color:var(--boot-text);background:#f7f3ea24;margin-bottom:3px;box-shadow:0 3px #030c1199,inset 0 1px #f7f3ea33}.boot-btn--secondary:hover{background:#f7f3ea3d}.boot-btn--secondary:active{background:#f7f3ea3d;transform:translateY(3px);box-shadow:0 0 #030c1199,inset 0 1px #f7f3ea29}.boot .boot-btn:focus-visible{outline:3px solid var(--boot-accent);outline-offset:3px}.boot .boot-btn--primary:focus-visible{outline-color:var(--boot-text)}.boot-fail{flex-direction:column;align-items:center;padding-top:16px;display:flex}.boot-fail__icon{width:30px;height:30px;color:var(--boot-danger);display:block}.boot-fail__title{color:var(--boot-text);text-wrap:balance;margin:6px 0 0;font-size:35px;font-weight:700;line-height:1.15}.boot-fail__body{color:var(--boot-text);text-wrap:pretty;margin:8px 0 0;font-size:26px;font-weight:400;line-height:1.25}.boot-fail__detail{max-width:100%;color:var(--boot-muted);overflow-wrap:anywhere;margin:8px 0 0;font-size:24px;font-weight:400;line-height:1.25}.boot-fail .boot-btn--primary{margin-top:16px}.boot[data-state=failed] .boot-scene{width:calc(var(--cw) * 1.5);height:calc(var(--ch) * 1.35);opacity:.45}.boot[data-state=failed] .boot-card,.boot[data-state=failed] .boot-card__flip,.boot[data-state=failed] .boot-deck,.boot[data-state=failed] .boot-bell,.boot[data-state=failed] .boot-bell-shadow,.boot[data-state=failed] .boot-ring,.boot[data-state=failed] .boot-tick{animation:none}@media (height>=880px),(width<=600px) and (height>=780px){.boot-copy{margin-bottom:0;position:relative}.boot-slow{margin-top:clamp(8px,1.8vh,16px);position:absolute;top:100%;left:50%;transform:translate(-50%)}}@media (height<=520px) and (orientation:landscape){.boot{--cw:clamp(56px, 20vh, 84px);padding-top:max(12px, env(safe-area-inset-top,0px));padding-bottom:max(12px, env(safe-area-inset-bottom,0px))}.boot__stack{flex-direction:row;justify-content:center;gap:clamp(8px,3vw,28px);width:auto;max-width:100%}.boot-copy{flex:0 auto;width:min(100%,330px)}.boot-status__text{font-size:34px}.boot-panel{padding:10px 18px 14px}.boot-fail{padding-top:10px}.boot-fail__icon{width:26px;height:26px}.boot-fail__body,.boot-fail__detail{margin-top:4px}.boot-fail .boot-btn--primary{margin-top:10px}}@media (height<=340px) and (orientation:landscape){.boot{padding-top:max(6px, env(safe-area-inset-top,0px));padding-bottom:max(6px, env(safe-area-inset-bottom,0px))}.boot-fail .boot-btn--primary{margin-top:8px}}@keyframes boot-mv-n{0%,4.706%{animation-timing-function:cubic-bezier(.16,.84,.3,1);transform:translate(0)rotate(0)}12.353%,78.824%{transform:translate(var(--x), var(--y)) rotate(var(--r));animation-timing-function:cubic-bezier(.55,0,.85,.35)}87.647%,to{transform:translate(0)rotate(0)}}@keyframes boot-fl-n{0%,8.235%{animation-timing-function:cubic-bezier(.4,0,.7,1);transform:rotateY(0)scale(1)}12.353%{animation-timing-function:cubic-bezier(.3,0,.2,1);transform:rotateY(98deg)scale(1.08)}16.471%,78.824%{animation-timing-function:cubic-bezier(.4,0,.7,1);transform:rotateY(180deg)scale(1)}83.235%{animation-timing-function:cubic-bezier(.3,0,.2,1);transform:rotateY(278deg)scale(1.05)}87.647%,to{transform:rotateY(360deg)scale(1)}}@keyframes boot-mv-e{0%,13.529%{animation-timing-function:cubic-bezier(.16,.84,.3,1);transform:translate(0)rotate(0)}21.176%,77.647%{transform:translate(var(--x), var(--y)) rotate(var(--r));animation-timing-function:cubic-bezier(.55,0,.85,.35)}86.471%,to{transform:translate(0)rotate(0)}}@keyframes boot-fl-e{0%,17.059%{animation-timing-function:cubic-bezier(.4,0,.7,1);transform:rotateY(0)scale(1)}21.176%{animation-timing-function:cubic-bezier(.3,0,.2,1);transform:rotateY(98deg)scale(1.08)}25.294%,77.647%{animation-timing-function:cubic-bezier(.4,0,.7,1);transform:rotateY(180deg)scale(1)}82.059%{animation-timing-function:cubic-bezier(.3,0,.2,1);transform:rotateY(278deg)scale(1.05)}86.471%,to{transform:rotateY(360deg)scale(1)}}@keyframes boot-mv-s{0%,22.353%{animation-timing-function:cubic-bezier(.16,.84,.3,1);transform:translate(0)rotate(0)}30%,76.471%{transform:translate(var(--x), var(--y)) rotate(var(--r));animation-timing-function:cubic-bezier(.55,0,.85,.35)}85.294%,to{transform:translate(0)rotate(0)}}@keyframes boot-fl-s{0%,25.882%{animation-timing-function:cubic-bezier(.4,0,.7,1);transform:rotateY(0)scale(1)}30%{animation-timing-function:cubic-bezier(.3,0,.2,1);transform:rotateY(98deg)scale(1.08)}34.118%,76.471%{animation-timing-function:cubic-bezier(.4,0,.7,1);transform:rotateY(180deg)scale(1)}80.882%{animation-timing-function:cubic-bezier(.3,0,.2,1);transform:rotateY(278deg)scale(1.05)}85.294%,to{transform:rotateY(360deg)scale(1)}}@keyframes boot-mv-w{0%,31.176%{animation-timing-function:cubic-bezier(.16,.84,.3,1);transform:translate(0)rotate(0)}38.824%,75.294%{transform:translate(var(--x), var(--y)) rotate(var(--r));animation-timing-function:cubic-bezier(.55,0,.85,.35)}84.118%,to{transform:translate(0)rotate(0)}}@keyframes boot-fl-w{0%,34.706%{animation-timing-function:cubic-bezier(.4,0,.7,1);transform:rotateY(0)scale(1)}38.824%{animation-timing-function:cubic-bezier(.3,0,.2,1);transform:rotateY(98deg)scale(1.08)}42.941%,75.294%{animation-timing-function:cubic-bezier(.4,0,.7,1);transform:rotateY(180deg)scale(1)}79.706%{animation-timing-function:cubic-bezier(.3,0,.2,1);transform:rotateY(278deg)scale(1.05)}84.118%,to{transform:rotateY(360deg)scale(1)}}@keyframes boot-bell-drop{0%,43.529%{animation-timing-function:cubic-bezier(.5,0,.9,.5);transform:translateY(-30px)scaleY(1)}49.412%{animation-timing-function:ease-out;transform:translateY(0)scaleY(1)}51.471%{animation-timing-function:cubic-bezier(.2,.9,.3,1);transform:translateY(0)scaleY(.94)}56.176%,72.941%{animation-timing-function:ease-in;transform:translateY(0)scaleY(1)}78.235%,to{transform:translateY(-12px)scaleY(1)}}@keyframes boot-bell-fade{0%,43.529%{opacity:0}46.176%,72.941%{opacity:1}78.235%,to{opacity:0}}@keyframes boot-bell-shadow{0%,43.529%{opacity:0;transform:scale(.55)}49.412%,72.941%{opacity:1;transform:scale(1)}78.235%,to{opacity:0;transform:scale(.8)}}@keyframes boot-ring-1{0%,49.411%{opacity:0;transform:scale(.5)}49.412%{opacity:.7;animation-timing-function:cubic-bezier(.1,.7,.3,1);transform:scale(.5)}70%,to{opacity:0;transform:scale(2.1)}}@keyframes boot-ring-2{0%,52.646%{opacity:0;transform:scale(.5)}52.647%{opacity:.45;animation-timing-function:cubic-bezier(.1,.7,.3,1);transform:scale(.5)}73.235%,to{opacity:0;transform:scale(1.7)}}@keyframes boot-tick{0%,49.411%{opacity:0;transform:rotate(var(--a)) translateY(calc(var(--cw) * -.74)) scaleY(.3)}49.412%{opacity:1;transform:rotate(var(--a)) translateY(calc(var(--cw) * -.74)) scaleY(.3);animation-timing-function:cubic-bezier(.1,.7,.3,1)}54.118%{opacity:1;transform:rotate(var(--a)) translateY(calc(var(--cw) * -.9)) scaleY(1);animation-timing-function:ease-out}61.765%,to{opacity:0;transform:rotate(var(--a)) translateY(calc(var(--cw) * -1.04)) scaleY(.6)}}@keyframes boot-deck-fade{0%,38.235%{opacity:1;transform:scale(1)}42.353%,75.294%{opacity:0;transform:scale(.94)}81.765%,to{opacity:1;transform:scale(1)}}@keyframes boot-dot-1{0%,24.99%{opacity:.25}25%,to{opacity:1}}@keyframes boot-dot-2{0%,49.99%{opacity:.25}50%,to{opacity:1}}@keyframes boot-dot-3{0%,74.99%{opacity:.25}75%,to{opacity:1}}@keyframes boot-slow-fade{0%{opacity:0}to{opacity:1}}@keyframes boot-slow-show{0%{visibility:hidden}to{visibility:visible}}@media (prefers-reduced-motion:reduce){.boot:not([data-state=failed]) .boot-card{transform:translate(var(--x), var(--y)) rotate(var(--r));animation:none}.boot:not([data-state=failed]) .boot-card__flip{animation:none;transform:rotateY(180deg)}.boot:not([data-state=failed]) .boot-deck,.boot .boot-ring,.boot .boot-tick,.boot .boot-dots{display:none}.boot:not([data-state=failed]) .boot-bell,.boot:not([data-state=failed]) .boot-bell-shadow{opacity:1;animation:none}.boot .boot-deck,.boot .boot-bell,.boot .boot-bell-shadow,.boot .boot-dots i{animation:none}.boot .boot-status__anim{display:none}.boot .boot-status__static{display:inline}.boot .boot-slow,.boot .boot-slow .boot-btn{animation-duration:.01ms}}</style>
+
+    <!-- Failure hooks (classic script, runs before the module script). The loading and slow states need no JS at all.
+         window.bootDone(): the title is ready, fade the loader out and remove it. window.bootFail(kind, detail): show
+         the failure panel (kind 'network' | 'error'). Once the app is ready nothing reports any more, so a later runtime
+         error never replaces the running game with this screen. -->
+    <script id="boot-js">
+      (function () {
+        var MSG = {
+          network: '게임 파일을 받는 중에 연결이 끊겼어요. 연결을 확인한 뒤 다시 시도해 주세요.',
+          error: '게임을 준비하다 오류가 났어요. 다시 시도해도 같으면 다른 브라우저로 열어 주세요.',
+        };
+        var ready = false;
+        var failure = null;
+
+        function byId(id) {
+          return document.getElementById(id);
+        }
+
+        // Shows the stored failure once the loader markup exists (an error can come before the body is parsed).
+        function render() {
+          var boot = byId('boot');
+          if (!failure || !boot || boot.dataset.state === 'failed') return;
+          boot.dataset.state = 'failed';
+          byId('boot-status').hidden = true;
+          byId('boot-slow').hidden = true;
+          byId('boot-fail-body').textContent = MSG[failure.kind] || MSG.error;
+          byId('boot-fail-detail').textContent = failure.text ? '오류 내용: ' + failure.text : '';
+          byId('boot-fail').hidden = false;
+          byId('boot-retry').focus();
+        }
+
+        function fail(kind, detail) {
+          if (ready || failure) return;
+          var text = String(detail || '').replace(/\s+/g, ' ');
+          if (text.length > 80) text = text.slice(0, 80) + '…';
+          failure = { kind: kind, text: text };
+          render();
+        }
+
+        function onError(e) {
+          var t = e.target;
+          if (t && t !== window) {
+            // A module script that could not be fetched. Images, styles and the like are not fatal.
+            if (t.tagName === 'SCRIPT' && t.type === 'module') fail('network', '스크립트를 받지 못함');
+            return;
+          }
+          if (e.filename && e.filename.indexOf(location.origin) !== 0) return; // extensions and other origins
+          if (/^ResizeObserver loop/.test(e.message || '')) return; // harmless browser notice
+          fail('error', e.message);
+        }
+
+        function onRejection(e) {
+          var r = e.reason;
+          fail('error', (r && r.message) || r);
+        }
+
+        function done() {
+          if (ready) return;
+          ready = true;
+          window.removeEventListener('error', onError, true);
+          window.removeEventListener('unhandledrejection', onRejection);
+          var boot = byId('boot');
+          if (!boot) return;
+          var remove = function () {
+            boot.remove();
+          };
+          if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return remove();
+          boot.setAttribute('aria-hidden', 'true');
+          boot.classList.add('boot--exit');
+          boot.addEventListener('transitionend', function (e) {
+            if (e.target === boot && e.propertyName === 'opacity') remove();
+          });
+          setTimeout(remove, 400); // in case transitionend never arrives (hidden tab, no style recalc)
+        }
+
+        window.bootFail = fail;
+        window.bootDone = done;
+        window.addEventListener('error', onError, true);
+        window.addEventListener('unhandledrejection', onRejection);
+        document.addEventListener('DOMContentLoaded', render);
+      })();
+    </script>
+    <script type="module" crossorigin src="/halligalli/assets/index-YMczcGDq.js"></script>
+    <link rel="stylesheet" crossorigin href="/halligalli/assets/index-BKa1NcvP.css">
+  </head>
+
+  <body>
+    <div id="app"></div>
+
+    <!-- Boot loader markup. It sits OUTSIDE #app so mounting the app does not destroy it before it has faded. The cards
+         and the bell are the game's own renders (public/boot/*.webp, exported from docs/prototypes/assets). -->
+    <div id="boot" class="boot" data-state="loading">
+      <div class="boot__stack">
+        <!-- Decoration only: hidden from screen readers. -->
+        <div class="boot-scene" aria-hidden="true">
+          <!-- The two cards that stay on the deck -->
+          <div class="boot-deck">
+            <div class="boot-deck__card boot-deck__card--1"><img src="/halligalli/boot/card-back.webp" alt="" width="210" height="294" decoding="async" /></div>
+            <div class="boot-deck__card boot-deck__card--2"><img src="/halligalli/boot/card-back.webp" alt="" width="210" height="294" decoding="async" /></div>
+          </div>
+
+          <!-- Clockwise turn order: north strawberry 1, east banana 2, south lime 3, west plum 4 -->
+          <div class="boot-card boot-card--n">
+            <div class="boot-card__shadow"></div>
+            <div class="boot-card__flip">
+              <div class="boot-card__face"><img src="/halligalli/boot/card-back.webp" alt="" width="210" height="294" decoding="async" /></div>
+              <div class="boot-card__face boot-card__face--front"><img src="/halligalli/boot/card-strawberry-1.webp" alt="" width="210" height="294" decoding="async" /></div>
+            </div>
+          </div>
+          <div class="boot-card boot-card--e">
+            <div class="boot-card__shadow"></div>
+            <div class="boot-card__flip">
+              <div class="boot-card__face"><img src="/halligalli/boot/card-back.webp" alt="" width="210" height="294" decoding="async" /></div>
+              <div class="boot-card__face boot-card__face--front"><img src="/halligalli/boot/card-banana-2.webp" alt="" width="210" height="294" decoding="async" /></div>
+            </div>
+          </div>
+          <div class="boot-card boot-card--s">
+            <div class="boot-card__shadow"></div>
+            <div class="boot-card__flip">
+              <div class="boot-card__face"><img src="/halligalli/boot/card-back.webp" alt="" width="210" height="294" decoding="async" /></div>
+              <div class="boot-card__face boot-card__face--front"><img src="/halligalli/boot/card-lime-3.webp" alt="" width="210" height="294" decoding="async" /></div>
+            </div>
+          </div>
+          <div class="boot-card boot-card--w">
+            <div class="boot-card__shadow"></div>
+            <div class="boot-card__flip">
+              <div class="boot-card__face"><img src="/halligalli/boot/card-back.webp" alt="" width="210" height="294" decoding="async" /></div>
+              <div class="boot-card__face boot-card__face--front"><img src="/halligalli/boot/card-plum-4.webp" alt="" width="210" height="294" decoding="async" /></div>
+            </div>
+          </div>
+
+          <!-- The bell drops in, squashes a little and rings -->
+          <div class="boot-ring boot-ring--1"></div>
+          <div class="boot-ring boot-ring--2"></div>
+          <div class="boot-bell-shadow"></div>
+          <div class="boot-bell"><img src="/halligalli/boot/bell-front.webp" alt="" width="320" height="201" decoding="async" /></div>
+          <div class="boot-ding">
+            <i class="boot-tick" style="--a: -62deg"></i>
+            <i class="boot-tick" style="--a: -40deg"></i>
+            <i class="boot-tick" style="--a: 40deg"></i>
+            <i class="boot-tick" style="--a: 62deg"></i>
+          </div>
+        </div>
+
+        <div class="boot-copy">
+          <!-- Loading state: the visible text is decoration (aria-hidden), the line read aloud is a hidden live region -->
+          <div class="boot-status" id="boot-status">
+            <p class="boot-status__text" aria-hidden="true">
+              <span class="boot-status__anim">카드를 나누고 있어요<span class="boot-dots"><i></i><i></i><i></i></span></span
+              ><span class="boot-status__static">게임을 준비하고 있어요</span>
+            </p>
+            <p class="boot-sr-only" role="status" aria-live="polite">게임을 준비하고 있어요</p>
+          </div>
+
+          <!-- After 10 s: appears by CSS animation-delay alone (no JS timer) -->
+          <div class="boot-slow boot-panel" id="boot-slow">
+            <p class="boot-slow__msg" role="status">생각보다 오래 걸리고 있어요. 연결이 느리면 조금 더 기다리거나 새로고침해 주세요.</p>
+            <button type="button" class="boot-btn boot-btn--secondary" onclick="location.reload()"><span class="boot-btn__label">새로고침</span></button>
+          </div>
+
+          <!-- Failure state: replaces the status text; the content is filled in at failure time so screen readers announce it -->
+          <div class="boot-fail boot-panel" id="boot-fail" role="alert" hidden>
+            <svg class="boot-fail__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9.5" />
+              <path d="M12 7.2v5.6" />
+              <path d="M12 16.6v.1" />
+            </svg>
+            <h2 class="boot-fail__title">게임을 불러오지 못했어요</h2>
+            <p class="boot-fail__body" id="boot-fail-body"></p>
+            <p class="boot-fail__detail" id="boot-fail-detail"></p>
+            <button type="button" class="boot-btn boot-btn--primary" id="boot-retry" onclick="location.reload()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" />
+                <path d="M21 3v5h-5" />
+              </svg>
+              <span class="boot-btn__label">다시 시도</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <noscript>
+      <p style="padding: 24px; color: #f7f3ea; font-family: sans-serif">이 게임은 JavaScript가 필요합니다. 브라우저에서 JavaScript를 켜 주세요.</p>
+    </noscript>
+  </body>
+</html>

@@ -1,0 +1,117 @@
+# Credits
+
+The 3D table, the cards, the bell model and the game logic of this project are original, and so are all sounds except
+the bell's ring and miss (two cuts of one recording) and blocked clicks (two layered hand recordings; see
+[Sound](#sound)). The interface font is Dongle (see [Font](#font)). The four fruit pictures on the card faces are based on the
+external icons below (R9 / D-39). Each one is changed before use. The original files are kept unmodified in
+`src/render/fruitIcons/`; the changes (recolouring, rotation, outline, crop) are applied once at startup by the code in
+that folder, and `src/render/fruitIcons/manifest.ts` is the single source of the list below. The game itself has no credits
+screen (D-75); this file ships with it as `licenses/CREDITS.txt`.
+
+| Fruit | Original | Author | License | Source |
+|---|---|---|---|---|
+| Strawberry | Fluent Emoji Flat — Strawberry (`fluent-emoji-flat:strawberry`) | [Microsoft Corporation](https://github.com/microsoft/fluentui-emoji) | [MIT](https://opensource.org/licenses/MIT) | <https://icon-sets.iconify.design/fluent-emoji-flat/strawberry/> |
+| Banana | Streamline Ultimate Color — Fruit Banana (`streamline-ultimate-color:fruit-banana`) | [Streamline](https://www.streamlinehq.com/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | <https://icon-sets.iconify.design/streamline-ultimate-color/fruit-banana/> |
+| Lime | Noto Emoji — Lemon (`noto-v1:lemon`) | [Google](https://github.com/googlefonts/noto-emoji) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | <https://icon-sets.iconify.design/noto-v1/lemon/> |
+| Plum | Firefox OS Emoji (FxEmoji) — Peach (`fxemoji:peach`) | [Mozilla](https://github.com/mozilla/fxemoji) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (artwork; the code of the set is Apache-2.0) | <https://icon-sets.iconify.design/fxemoji/peach/> |
+
+Attribution for the Streamline icon is given as the author requests (credit to [Streamline](https://www.streamlinehq.com/), see
+<https://github.com/webalys-hq/streamline-vectors>).
+
+The files were downloaded from the Iconify API (`https://api.iconify.design/<set>/<name>.svg`).
+
+## Changes made
+
+Every icon: a common dark outline (`#263641`, 4% of the icon's long side) was added and the picture was cropped to its
+visible bounds with 4% padding. In addition:
+
+- **Strawberry** — body recoloured `#F8312F` → `#D94A65`, seeds `#1C1C1C` → `#263641`. Leaves and stem unchanged.
+- **Banana** — body recoloured `#FFEF5E` → `#EBCB4B`, light side `#FFF9BF` → `#FFF0A0`; the original outer outline
+  strokes were removed and the inner ridge line redrawn in `#263641` (2.5% of the icon size); rotated 20° clockwise.
+- **Lime** — this is the *lemon* of Noto Emoji recoloured to a lime: `#FCC21B` → `#69A84F`, shade `#F79329` → `#4B7F3A`,
+  highlight `#FFFFFF` → `#B8D991`; rotated 41° clockwise.
+- **Plum** — this is the *peach* of FxEmoji recoloured to a plum: `#FF9C7F` → `#7462AA`, shade `#FF5F5F` → `#594A89`,
+  highlight `#FFC2B6` → `#B2A3DC`. Leaves unchanged.
+
+**CC BY 4.0 notice (Streamline, Mozilla):** these two pictures were changed (recoloured, rotated, outlined, cropped) as
+listed above. They are used under the Creative Commons Attribution 4.0 International license
+(<https://creativecommons.org/licenses/by/4.0/>); no endorsement by the authors is implied.
+
+## Sound
+
+Three cues use recordings: bell ring and miss are cut from the same bell strike; blocked clicks layer two hand
+recordings. Every other sound is synthesized by the game
+(`src/audio/sfx.ts`) and needs no credit. The recordings' data is in `src/audio/soundCredits.ts`; the same entries are
+listed here.
+
+| Use | Title | Author | License | Source |
+|---|---|---|---|---|
+| Bell ring | Counter bell #3 (BigSoundBank #2531) | [Joseph SARDIN](https://bigsoundbank.com/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain dedication) | <https://bigsoundbank.com/sound-2531-sonnette-de-comptoir-3.html> |
+| Bell miss (derived from the same recording) | Counter bell #3 (BigSoundBank #2531) | [Joseph SARDIN](https://bigsoundbank.com/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain dedication) | <https://bigsoundbank.com/sound-2531-sonnette-de-comptoir-3.html> |
+
+**Bell ring.** The game plays `public/audio/bell-counter-3.m4a`, made from that recording. Changes made: trimmed to the
+first strike (the original holds several) and cut to 1.0 s, a short fade-in at the onset and a 0.45 s fade-out,
+peak-normalized to -1 dBFS, and encoded as mono AAC (m4a). If the recording cannot be loaded or decoded, the game plays a
+synthesized bell chord instead.
+
+**Bell miss.** The game plays `public/audio/bell-miss.m4a`, made from the same recording and the same first strike.
+Changes made: first strike only, low-passed at 3.5 kHz (1-pole filter), shortened by an exponential decay with a 22 ms time
+constant (a bell damped by hand), cut to 0.25 s with a 30 ms fade-out, peak-normalized to -1 dBFS, and encoded as mono AAC
+(m4a). If it cannot be loaded or decoded, the game plays a short synthesized noise tick instead.
+
+**Blocked click (hand over hand).** The game plays `public/audio/bell-blocked.m4a`, layered from:
+
+- [glovedhandsclapping2](https://freesound.org/people/Reitanna/sounds/218214/) by [Reitanna](https://freesound.org/people/Reitanna/), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Hand Slap on Sweater](https://freesound.org/people/oscaraudiogeek/sounds/333516/) by [oscaraudiogeek](https://freesound.org/people/oscaraudiogeek/), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+Changes:
+
+- layered two CC0 hand sounds split at 400 Hz (218214 below, 333516 above)
+- phone-speaker EQ
+- 0.300 s mono AAC (m4a), playback gain 0.692 (8 dB below the confirmed ring)
+- played together with the bell ring on a blocked click, onsets aligned
+- bell ring on a blocked click muffled by two 1.8 kHz low-pass stages and damping with a 0.12 s time constant, and played +12 dB louder
+
+RMS is measured over a fixed first-100 ms window. A blocked click starts a new bell voice and this hand sound together.
+The new bell voice fades the previous ring to silence over 40 ms; the hand sound stays on its own bus.
+Only the blocked ring (including its synthesized fallback) passes through two serial lowpass filters at 1800 Hz
+(WebAudio Q -3.0103 dB). Its bus gain is the confirmed ring's 0.88 raised by +12 dB (0.88 x 10^(12/20) = 3.5033); it
+starts decaying from that level after 30 ms with a 0.12 s time constant.
+When another ring chokes it, the 40 ms fade starts at its current decayed gain. Confirmed rings remain unchanged.
+The recorded hand starts 0.875 ms after the ring node so their recorded onsets coincide.
+Each recording has its own synthesized fallback; mixed/fallback pairs start at the same AudioContext time.
+
+CC0 1.0 requires no attribution and no license text file; the credit is given anyway, with the link above.
+
+## Font
+
+The text of the whole interface (the boot screen, the title, the table's badges, toasts and dialogs) is set in
+**Dongle**, a Korean display font (D-67). It is self-hosted; nothing is requested from Google at run time. The same data
+lives in `src/ui/fontCredits.ts`.
+
+| Use | Font | Author | License | Source |
+|---|---|---|---|---|
+| Interface text | Dongle Regular (400) and Bold (700) | [Yanghee Ryu / The Dongle Project Authors](https://github.com/yangheeryu/Dongle) | [SIL OFL 1.1](https://openfontlicense.org/open-font-license-official-text/) | <https://fonts.google.com/specimen/Dongle> |
+
+Copyright 2021 The Dongle Project Authors (<https://github.com/yangheeryu/Dongle>). The font software is used under the SIL
+Open Font License, Version 1.1 (`LICENSES/OFL-1.1-Dongle.txt`; the game ships it as `licenses/OFL-1.1-Dongle.txt` and links it
+from the credits). Changes made: the two files `public/fonts/dongle-400.woff2` and `public/fonts/dongle-700.woff2` are the
+subsets that Google Fonts serves for a list of characters (the Hangul and ASCII characters the game uses), downloaded by
+`scripts/font-subset.mjs` (`npm run font-subset`); the glyphs themselves are not edited. The size is adjusted in the style
+sheet only (`size-adjust: 160%` with matching ascent / descent overrides in `src/styles.css`), which scales the font as
+drawn without changing the font file. The font keeps its name, and it is not sold on its own.
+
+## License texts
+
+The complete license texts are in the `LICENSES/` folder:
+
+- `LICENSES/MIT-Microsoft-Fluent-Emoji.txt` — MIT license, copyright and permission notice (Fluent Emoji).
+- `LICENSES/Apache-2.0-Noto-Emoji.txt` — notice plus the full Apache License 2.0 text (Noto Emoji).
+- `LICENSES/CC-BY-4.0-Streamline-FxEmoji.txt` — attribution plus the full Creative Commons Attribution 4.0 International
+  legal code (Streamline, Mozilla FxEmoji).
+- `LICENSES/OFL-1.1-Dongle.txt` — copyright notice plus the full SIL Open Font License 1.1 (Dongle).
+
+CC0 1.0 (the bell, miss and blocked-hand recordings) needs no text file here: <https://creativecommons.org/publicdomain/zero/1.0/>.
+
+The game ships the same files: they are served at `licenses/<file>` (copies live in `public/licenses/`, this file as `CREDITS.txt` so
+browsers show it; a unit test keeps the copies identical).
